@@ -25,7 +25,7 @@ export function Header({ activeView, onNavigate, onOpenBooking }: HeaderProps) {
           onClick={() => onNavigate('home')}
           className="font-display text-[17px] font-extrabold tracking-[-0.03em] text-[#17191E] transition hover:text-[#6B5B8C]"
         >
-          Parul
+          Parul Gupta
         </button>
 
         <nav aria-label="Primary navigation" className="hidden items-center gap-0.5 lg:flex">

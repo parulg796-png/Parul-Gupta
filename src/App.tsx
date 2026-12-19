@@ -113,7 +113,7 @@ export default function App() {
       <footer className="shrink-0 border-t border-[#DFE3EA]/80 bg-[#F6F7F9]">
         <div className="mx-auto flex h-10 max-w-[1280px] items-center justify-between gap-4 px-5 text-[11.5px] text-[#555C6B] lg:px-8">
           <span className="truncate">
-            Parul · IIT Delhi · IIEX Bangkok · IIL USA
+            Parul Gupta · IIT Delhi · IIEX Bangkok · IIL USA
           </span>
           <a
             href={`mailto:${CONTACT_EMAIL}`}

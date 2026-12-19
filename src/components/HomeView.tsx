@@ -38,7 +38,7 @@ export function HomeView({ onNavigate, onExploreCategory }: HomeViewProps) {
     <section className="mx-auto flex h-full w-full max-w-[960px] flex-col items-center justify-center px-5 py-8 text-center lg:px-8">
       <div className="reveal-soft flex w-full flex-col items-center">
         <p className="text-[12px] font-medium tracking-[0.04em] text-[#555C6B]">
-          Senior AI &amp; Data Officer · Author · Speaker · AI Coach
+          Parul Gupta · Senior AI &amp; Data Officer · Author · Speaker · AI Coach
         </p>
 
         <h1 className="headline-balance mt-4 font-display text-[clamp(2.5rem,6vw,4.5rem)] leading-[1.03] font-bold tracking-[-0.038em] text-[#17191E]">
@@ -47,9 +47,10 @@ export function HomeView({ onNavigate, onExploreCategory }: HomeViewProps) {
           around <span className="text-[#6B5B8C]">real work.</span>
         </h1>
 
-        <p className="mt-5 max-w-[54ch] text-[15.5px] leading-[1.62] text-[#555C6B] sm:text-[16.5px]">
-          Eight-plus years in Business Analysis and AI—helping individuals, leaders,
-          and global teams move from overwhelm to calm, practical everyday impact.
+        <p className="mt-5 max-w-[56ch] text-[15.5px] leading-[1.62] text-[#555C6B] sm:text-[16.5px]">
+          Parul Gupta is an author, international speaker, and AI coach with 8+ years in
+          Business Analysis and AI—helping individuals, leaders, and global teams move
+          from overwhelm to calm, practical everyday impact.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
