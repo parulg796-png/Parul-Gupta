@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://parulg796-png.github.io/Parul-Gupta/sitemap.xml
