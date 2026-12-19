@@ -1,11 +1,11 @@
 export const CONTACT_EMAIL = 'parulg.796@gmail.com';
 
 export const IMAGES = {
-  authorPortrait: '/assets/aistudio/WhatsApp_Image_2026-12-19_at_5.04.06_PM_0c671ced.jpeg',
-  iiexStage: '/assets/aistudio/WhatsApp_Image_2026-12-19_at_3.59.52_PM_9d4b8d57.jpeg',
-  iiexPortrait: '/assets/aistudio/WhatsApp_Image_2026-12-19_at_3.59.28_PM_e1343d0f.jpeg',
-  workshop: '/src/assets/images/workshop_global_session_1797675129341.jpg',
-  book: '/src/assets/images/author_book_stilllife_1797675128894.jpg',
+  authorPortrait: './assets/aistudio/WhatsApp_Image_2026-12-19_at_5.04.06_PM_0c671ced.jpeg',
+  iiexStage: './assets/aistudio/WhatsApp_Image_2026-12-19_at_3.59.52_PM_9d4b8d57.jpeg',
+  iiexPortrait: './assets/aistudio/WhatsApp_Image_2026-12-19_at_3.59.28_PM_e1343d0f.jpeg',
+  workshop: './src/assets/images/workshop_global_session_1797675129341.jpg',
+  book: './src/assets/images/author_book_stilllife_1797675128894.jpg',
 } as const;
 
 export interface SpeakerBio {
@@ -113,6 +113,15 @@ export const PRESS_ASSETS = [
     dimensions: 'Vertical · Full Length',
     note: 'Official conference backdrop portrait in Bangkok.',
     fitClass: 'object-cover object-top',
+  },
+  {
+    id: 'author-photo',
+    src: IMAGES.authorPortrait,
+    filename: 'Parul-Author-Portrait.jpeg',
+    title: 'Author & Coach Portrait',
+    dimensions: 'Landscape · Headshot',
+    note: 'Approved portrait for speaker programs, articles, and event pages.',
+    fitClass: 'object-cover object-[55%_18%]',
   },
 ] as const;
 

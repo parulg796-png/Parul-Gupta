@@ -1,4 +1,4 @@
-import { ArrowRight, MessageSquare } from 'lucide-react';
+import { ArrowRight, MessageSquare, Sparkles } from 'lucide-react';
 import type { AppView } from '../types/app';
 import type { OfferCategory } from '../data/portfolioData';
 
@@ -63,11 +63,19 @@ export function HomeView({ onNavigate, onExploreCategory }: HomeViewProps) {
           </button>
           <button
             type="button"
-            onClick={() => onNavigate('speak')}
-            className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-[#DFE3EA] bg-white px-6 text-[13.5px] font-semibold text-[#17191E] transition hover:border-[#6B5B8C] hover:bg-[#F1EDF7] hover:text-[#544572]"
+            onClick={() => onNavigate('ask')}
+            className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-[#DFE3EA] bg-white px-5 text-[13.5px] font-semibold text-[#17191E] transition hover:border-[#6B5B8C] hover:bg-[#F1EDF7] hover:text-[#544572]"
           >
             <MessageSquare className="h-4 w-4 text-[#6B5B8C]" aria-hidden="true" />
-            Speak to Her
+            Ask AI
+          </button>
+          <button
+            type="button"
+            onClick={() => onNavigate('lab')}
+            className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-[#DFE3EA] bg-white px-5 text-[13.5px] font-semibold text-[#17191E] transition hover:border-[#6B5B8C] hover:bg-[#F1EDF7] hover:text-[#544572]"
+          >
+            <Sparkles className="h-4 w-4 text-[#6B5B8C]" aria-hidden="true" />
+            Try AI Lab
           </button>
         </div>
 

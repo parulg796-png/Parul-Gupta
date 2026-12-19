@@ -1,35 +1,42 @@
-export type AppView = 'home' | 'offerings' | 'speak' | 'author';
+export type AppView =
+  | 'home'
+  | 'offerings'
+  | 'ask'
+  | 'lab'
+  | 'compass'
+  | 'kit'
+  | 'author';
+
+export type LabMode = 'diagnose' | 'keynote' | 'spark';
 
 export interface AskMessage {
   role: 'user' | 'assistant';
   text: string;
-  suggestedView?: 'offerings' | 'author' | 'book' | null;
+  suggestedView?: AppView | 'book' | null;
   suggestedLabel?: string | null;
 }
 
-export interface AskResponse {
-  answer: string;
-  suggestedView?: 'offerings' | 'author' | 'book' | null;
-  suggestedLabel?: string | null;
+export interface DiagnoseResult {
+  rootProblem: string;
+  compassPillar: string;
+  pillarReason: string;
+  firstStep: string;
+  readyPrompt: string;
+  workshopFit: string;
+  encouragingNote: string;
 }
 
-export async function askParulGuide(question: string, history: AskMessage[]): Promise<AskResponse> {
-  const response = await fetch('/api/ai/ask', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      question,
-      history: history.map((m) => ({ role: m.role, text: m.text })),
-    }),
-  });
+export interface KeynotePitchResult {
+  title: string;
+  hook: string;
+  takeaways: string[];
+  compassTieIn: string;
+  interactiveMoment: string;
+}
 
-  const data = await response.json().catch(() => null);
-  if (!response.ok) {
-    const message =
-      data && typeof data.error === 'string'
-        ? data.error
-        : `Request failed (${response.status}). Please try again.`;
-    throw new Error(message);
-  }
-  return data as AskResponse;
+export interface DailySparkResult {
+  cardTitle: string;
+  question: string;
+  experiment: string;
+  closingLine: string;
 }
