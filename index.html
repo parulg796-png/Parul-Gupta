@@ -41,6 +41,7 @@
   .btn.ghost { background: transparent; color: inherit; }
 
   .bio { display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: center; }
+  .bio > div { min-width: 0; }
   .portrait { width: 220px; height: 220px; border-radius: 28px; object-fit: cover; box-shadow: 0 20px 60px rgba(0,0,0,.45); border: 2px solid var(--line); display: block; }
   h2 { font-size: clamp(26px, 4vw, 38px); margin: 0 0 14px; font-weight: 800; letter-spacing: -.01em; }
   .bio p { color: #e2e8f0; opacity: .9; font-size: 17px; margin: 0 0 12px; }
@@ -325,7 +326,7 @@
   <a class="tab" data-p="top" href="#top">Home</a>
   <a class="tab" data-p="offers" href="#offers">Ideas</a>
   <a class="tab" data-p="workshops" href="#workshops">Coaching</a>
-  <a class="tab" data-p="contact" href="#contact">Build with me</a>
+  <a class="tab" data-p="contact" href="#contact">Let's speak!</a>
   <a class="tab" data-p="about" href="#about">Founder</a>
 </nav>
 
@@ -479,8 +480,11 @@
   <canvas class="bg" data-kind="calm" aria-hidden="true"></canvas>
   <div class="wrap content reveal">
     <div class="eyebrow">Open to anyone</div>
-    <h2>Build with me.</h2>
+    <h2>Let's speak!</h2>
     <p class="lede">Bring AI transformation to your business or your life, and empower yourself with the right knowledge. I am building a community of people who build with AI, and you are most welcome to join.</p>
+    <div class="btns" style="margin-bottom:8px">
+      <a class="btn primary" href="https://topmate.io/parul_gupta/2149714" target="_blank" rel="noopener">Book a consultation with me →</a>
+    </div>
     <!-- Add your form key from a free form service (for example Web3Forms) before publishing. -->
     <form action="https://api.web3forms.com/submit" method="post" id="contactForm" class="community-form">
       <input type="hidden" name="access_key" value="7b8a3e79-eb96-4e99-8da0-891fa2db2f08">
@@ -490,7 +494,7 @@
       <input type="email" name="email" placeholder="Your email" required aria-label="Your email" autocomplete="email">
       <select name="interest" id="interest" aria-label="Why you are reaching out">
         <option value="Join the community">Join the community</option>
-        <option value="Build or automate something">Build with me</option>
+        <option value="Build or automate something">Let's speak</option>
         <option value="One-to-one session">Book a one-to-one session</option>
         <option value="Team workshop">Enquire about a team workshop</option>
         <option value="Coffee chat, in person or virtual">Book a coffee chat</option>
@@ -764,7 +768,7 @@
     fetch('https://api.web3forms.com/submit', { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
       .then(function (r) { return r.json(); })
       .then(function (d) {
-        if (d.success) { note.textContent = 'Thank you. Your message is on its way, and I will reply personally.'; f.reset(); if (onOk) onOk(); }
+        if (d.success) { note.textContent = 'Thank you. I have received your message and will get back to you soon!'; f.reset(); if (onOk) onOk(); }
         else { note.textContent = 'Something went wrong. Please try again in a moment.'; }
       })
       .catch(function () { note.textContent = 'Could not send right now. Please try again in a moment.'; });
@@ -795,7 +799,7 @@
     document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !quick.hidden) closeQuick(); });
     quickForm.addEventListener('submit', function (ev) {
       ev.preventDefault();
-      sendWeb3(quickForm, qNote, function () { setTimeout(closeQuick, 1800); });
+      sendWeb3(quickForm, qNote, function () { setTimeout(closeQuick, 4000); });
     });
   }
 
@@ -830,7 +834,7 @@
   if (buildForm) {
     buildForm.addEventListener('submit', function (ev) {
       ev.preventDefault();
-      buildNote.textContent = 'Thank you. Your interest is noted. I will reply personally.';
+      buildNote.textContent = 'Thank you. I have received your interest and will get back to you soon!';
       buildForm.reset();
       setAuto();
       if (timeWrap && bJoin) timeWrap.hidden = bJoin.value !== 'Coffee chat';
